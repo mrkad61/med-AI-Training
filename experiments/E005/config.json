@@ -1,0 +1,27 @@
+{
+  "experiment_id": "E005",
+  "dataset_version": "dataset-v1 / split-v1",
+  "dataset_v1_sha256": "9b4be31480de313bb43cc6e5ac502fa197479211f66d41a0af7b53e38e943dc9",
+  "backbone": "dbmdz/bert-base-turkish-cased",
+  "seed": 42,
+  "max_length": 256,
+  "loss": "Class-Balanced Cross Entropy (Effective Number)",
+  "class_balance_beta": 0.9999,
+  "learning_rate": 0.00003,
+  "weight_decay": 0.01,
+  "train_batch": 8,
+  "gradient_accumulation_steps": 4,
+  "effective_train_batch": 32,
+  "eval_batch": 16,
+  "max_epochs": 10,
+  "early_stopping_patience": 2,
+  "selection_metric": "validation macro F1",
+  "frozen_test_policy": "not touched during training/model selection",
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.6",
+    "sklearn": "1.6.1",
+    "gpu": "Tesla T4"
+  }
+}

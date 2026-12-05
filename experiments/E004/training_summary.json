@@ -1,0 +1,14 @@
+{
+  "best_checkpoint": "/content/drive/MyDrive/Bitirme Projesi - Model Geliştirme/02 - Deney Çıktıları/E004_BERTurk_WeightedFocal_Gamma2_v1/checkpoints/checkpoint-17148",
+  "best_metric": 0.7762165470778398,
+  "global_step": 25722,
+  "epoch": 6,
+  "train_metrics": {
+    "train_runtime": 9487.0115,
+    "train_samples_per_second": 144.598,
+    "train_steps_per_second": 4.519,
+    "total_flos": 80841377274055490,
+    "train_loss": 0.2341054362166624,
+    "epoch": 6
+  }
+}

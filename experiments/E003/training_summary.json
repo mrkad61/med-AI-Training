@@ -1,0 +1,14 @@
+{
+  "best_checkpoint": "/content/drive/MyDrive/Bitirme Projesi - Model Geliştirme/02 - Deney Çıktıları/E003_BERTurk_WCE_Max128_v1/checkpoints/checkpoint-12861",
+  "best_metric": 0.7794276536032394,
+  "global_step": 21435,
+  "epoch": 5,
+  "train_metrics": {
+    "train_runtime": 5638.2792,
+    "train_samples_per_second": 243.301,
+    "train_steps_per_second": 7.603,
+    "total_flos": 44381835651415100,
+    "train_loss": 0.4621691935819319,
+    "epoch": 5
+  }
+}
