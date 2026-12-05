@@ -1,0 +1,12 @@
+{
+  "validation_loss": 0.5583077073097229,
+  "validation_accuracy": 0.8371238628411477,
+  "validation_balanced_accuracy": 0.777333945426934,
+  "validation_precision_macro": 0.8004824367131403,
+  "validation_recall_macro": 0.777333945426934,
+  "validation_f1_macro": 0.7812568579105422,
+  "validation_f1_weighted": 0.8326904315196507,
+  "validation_runtime": 56.4457,
+  "validation_samples_per_second": 303.796,
+  "validation_steps_per_second": 18.992
+}
